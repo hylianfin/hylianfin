@@ -30,7 +30,7 @@ Outside the terminal I play **volleyball and paravolley**.
 <a href="https://github.com/flosskosova">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/flossk-white.svg">
-  <img src="assets/flossk-black.svg" width="180" align="right" alt="FLOSSK">
+  <img src="assets/flossk-black.svg" width="120" align="right" alt="FLOSSK">
 </picture>
 </a>
 
@@ -45,11 +45,11 @@ It's close to the kind of work I enjoy most: technology education, experimentati
 Building something interesting, working on open source or experimenting with hardware? Reach out.
 
 <p align="center">
-<a href="https://www.linkedin.com/in/ruhan-pacolli/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/ruhan.paco/"><img src="assets/btn-instagram.svg" height="44" alt="Instagram"></a>
-<a href="https://x.com/Ruhanpaco"><img src="assets/btn-x.svg" height="44" alt="X"></a>
-<a href="https://discord.com/users/1288952856136908894"><img src="assets/btn-discord.svg" height="44" alt="Discord"></a>
-<a href="mailto:ruhan.pacolli@elitedev-agency.online"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
+<a href="https://www.linkedin.com/in/ruhan-pacolli/"><img src="assets/btn-linkedin.svg" height="32" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/ruhan.paco/"><img src="assets/btn-instagram.svg" height="32" alt="Instagram"></a>
+<a href="https://x.com/Ruhanpaco"><img src="assets/btn-x.svg" height="32" alt="X"></a>
+<a href="https://discord.com/users/1288952856136908894"><img src="assets/btn-discord.svg" height="32" alt="Discord"></a>
+<a href="mailto:ruhan.pacolli@elitedev-agency.online"><img src="assets/btn-email.svg" height="32" alt="Email"></a>
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="Software is the tool. Building is the point.">
