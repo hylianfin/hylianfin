@@ -10,11 +10,16 @@ I started building websites at **9 years old**. Today I work across web, mobile,
 
 Outside the terminal I play **volleyball and paravolley**.
 
-## <img src="assets/title-building.svg" width="100%" alt="What I'm building">
+## <img src="assets/title-building.svg" width="100%" alt="Main projects">
 
 <p align="center">
-<a href="https://github.com/hylianfin/Aliro-homekey"><img src="assets/card-aliro.svg" width="49%" alt="Aliro HomeKey: open-source access control on ESP32"></a>
-<a href="https://elitedev-agency.com"><img src="assets/card-elitedev.svg" width="49%" alt="EliteDev Agency: my software development company"></a>
+<a href="https://github.com/hylianfin/Aliro-homekey"><img src="assets/card-aliro.svg" width="49%" alt="Aliro HomeKey: ESP32 firmware implementing the CSA Aliro access-control protocol for smart locks"></a>
+<a href="https://github.com/hylianfin/MiniKV"><img src="assets/card-minikv.svg" width="49%" alt="MiniKV: a small distributed key-value store in Python"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/hylianfin/esp32-mp3-player-ble"><img src="assets/card-mp3.svg" width="49%" alt="ESP32 MP3 Player: a portable Bluetooth MP3 player"></a>
+<a href="https://github.com/hylianfin/Organization-MS"><img src="assets/card-flosskms.svg" width="49%" alt="FLOSSK MS: membership and space management for FLOSSK and Prishtina Hackerspace"></a>
 </p>
 
 ## <img src="assets/title-inventory.svg" width="100%" alt="Tech stack">
